@@ -1,1 +1,0 @@
-![Harta Rapire](https://media.discordapp.net/attachments/1236788677061906503/1236790330314194964/rapire_gambetti.png?ex=665256c1&is=66510541&hm=25847f54d6ad99e076c5ab663aed3aa8ff5dc313de3dc00c0e2ac47505eff40f&=&format=webp&quality=lossless&width=546&height=676)
