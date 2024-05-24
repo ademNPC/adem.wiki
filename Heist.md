@@ -39,3 +39,4 @@
 * Persoane: 14-32
 * Necesar: `x Card acces Cazino #1` `x Card acces Cazino #2` `1x Autofiletant` `1x Stick USB` `1x Burghiu Conic`
 * Castigat: `Bijuteri` `$30.000.000`  
+***
