@@ -1,1 +1,1 @@
-[Interactive Calculator](https://ademnpc.github.io/repository/calculator.html)
+[Interactive Calculator](https://ademnpc.github.io/adem/calculator.html)
