@@ -1,0 +1,1 @@
+Banii pot sa difere in functie de norocul persoanei ce ii ia
