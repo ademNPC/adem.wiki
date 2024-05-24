@@ -1,1 +1,0 @@
-![Alt Text](https://wiki.furyrp.ro/economie/spalare.html)![](https://wiki.furyrp.ro/economie/spalare.html)
