@@ -1,3 +1,4 @@
-## Explicatie
+## Disclaimer
 
-Aceasta pagina a fost pacuta strict deoarece nu mai am chef sa am sute de servere pe discord 
+Aceasta pagina este facuta deoarece ma plictisesc, pentru ca pot si ca nu mai am chef sa am 
+sute de servere de discord. Mersi ca ai citit acest text absolut inutil. Gambetti oricum e ce trebuie!
