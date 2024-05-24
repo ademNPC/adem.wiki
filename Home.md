@@ -1,1 +1,1 @@
-Welcome to the adem wiki!
+![Alt Text](https://wiki.furyrp.ro/economie/spalare.html)
