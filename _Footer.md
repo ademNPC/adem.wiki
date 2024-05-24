@@ -1,0 +1,1 @@
+Banii pot sa difere la jafuri in functie de noroc
